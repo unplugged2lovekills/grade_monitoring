@@ -1,0 +1,26 @@
+{
+  "__type__": "UniversityManager",
+  "students": [
+    {
+      "__type__": "Student",
+      "full_name": "буткарева анастасия",
+      "email": "nastya.butkareva@bk.ru",
+      "student_id": "3K-101",
+      "group": "ИВТ-21",
+      "grades": {}
+    },
+    {
+      "__type__": "Student",
+      "full_name": "буткарева анастасия",
+      "email": "nastya.butkareva@bk.ru",
+      "student_id": "3К-101",
+      "group": "ИВТ-21",
+      "grades": {
+        "Матан": [
+          5
+        ]
+      }
+    }
+  ],
+  "teachers": []
+}
